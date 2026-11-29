@@ -6,19 +6,19 @@ class Hach < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jonbaldie/hach/releases/download/v0.1.17/hach_0.1.17_darwin_arm64.tar.gz"
-      sha256 "94403b9c70bbc8003b8e19770956d0cd549fce5e2c075c4c8ccba58d8be795e1"
+      url "https://github.com/jonbaldie/hach/releases/download/v0.1.18/hach_0.1.18_darwin_arm64.tar.gz"
+      sha256 "fc019af3091f0ed3be4f3936cace69e9b9fed77e2d3bdc38b12fb9e9d2b16749"
     end
 
     on_intel do
-      url "https://github.com/jonbaldie/hach/releases/download/v0.1.17/hach_0.1.17_darwin_amd64.tar.gz"
-      sha256 "eb88c843edbac6f5541eb8dc82e23c99ecf2943aaef2335fb82e836e33796b8e"
+      url "https://github.com/jonbaldie/hach/releases/download/v0.1.18/hach_0.1.18_darwin_amd64.tar.gz"
+      sha256 "d981c970acbfe2ec639d71eff37a7ac939e6e13fe17974297987907183a4293b"
     end
   end
 
   on_linux do
-    url "https://github.com/jonbaldie/hach/releases/download/v0.1.17/hach_0.1.17_linux_amd64.tar.gz"
-    sha256 "06018fb5c603575e1080f2b17550c07c773dfd9f93b1807a8efe4bfaeb073812"
+    url "https://github.com/jonbaldie/hach/releases/download/v0.1.18/hach_0.1.18_linux_amd64.tar.gz"
+    sha256 "e17f6688ba5b1fea6c70443dec75f1ada6da6c0e030b3b39dfa38db23bb2ce7b"
   end
 
   def install
@@ -27,6 +27,6 @@ class Hach < Formula
   end
 
   test do
-    assert_match "0.1.17", shell_output("#{bin}/hach --version")
+    assert_match "0.1.18", shell_output("#{bin}/hach --version")
   end
 end
