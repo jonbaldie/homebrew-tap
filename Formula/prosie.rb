@@ -2,30 +2,30 @@ class Prosie < Formula
   desc "Official command-line interface for the Prosie novel writing platform"
   homepage "https://github.com/jonbaldie/prosie-cli"
   license "MIT"
-  version "0.8.0"
+  version "0.9.0"
   version_scheme 2
 
   on_macos do
     on_arm do
-      url "https://github.com/jonbaldie/prosie-cli/releases/download/v0.8.0/prosie_0.8.0_darwin_arm64.tar.gz"
-      sha256 "6a7de8064d90fba645bf6f407a7bac1122d7805f26f8e2731048c9dea6c02ef2"
+      url "https://github.com/jonbaldie/prosie-cli/releases/download/v0.9.0/prosie_0.9.0_darwin_arm64.tar.gz"
+      sha256 "023a18629cbe59709c6c1d65d4e94046c0ef9ada3df77475110d83fa2782e67f"
     end
 
     on_intel do
-      url "https://github.com/jonbaldie/prosie-cli/releases/download/v0.8.0/prosie_0.8.0_darwin_amd64.tar.gz"
-      sha256 "9a1cf0136296ee6d237bc99b2e8055b59e2c1be31f34bf0dd66a93e659fc7064"
+      url "https://github.com/jonbaldie/prosie-cli/releases/download/v0.9.0/prosie_0.9.0_darwin_amd64.tar.gz"
+      sha256 "028f0120f2267c8a6894cc26c2d25762d072bc36a3710f02a9449193c74339b2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jonbaldie/prosie-cli/releases/download/v0.8.0/prosie_0.8.0_linux_arm64.tar.gz"
-      sha256 "76b9c3b769a5f5cfd312f02e4e52b24b3a5ecb47c4c4e0b94fc909f3b3c8565d"
+      url "https://github.com/jonbaldie/prosie-cli/releases/download/v0.9.0/prosie_0.9.0_linux_arm64.tar.gz"
+      sha256 "5def96d3bd23f7272f260214cd45aa90103280215b1eca16d21e223f487b9929"
     end
 
     on_intel do
-      url "https://github.com/jonbaldie/prosie-cli/releases/download/v0.8.0/prosie_0.8.0_linux_amd64.tar.gz"
-      sha256 "b2b4db98cea5cabb3034823a2306c88fa469cb50d21ac10c961b3079df97a9ec"
+      url "https://github.com/jonbaldie/prosie-cli/releases/download/v0.9.0/prosie_0.9.0_linux_amd64.tar.gz"
+      sha256 "05d166b40a2315678d0f832cb1165719f4a1c3d73101454525145768d14c82a8"
     end
   end
 
@@ -35,6 +35,6 @@ class Prosie < Formula
   end
 
   test do
-    assert_match "0.8.0", shell_output("#{bin}/prosie version")
+    assert_match "0.9.0", shell_output("#{bin}/prosie version")
   end
 end
